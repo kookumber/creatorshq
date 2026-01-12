@@ -1,0 +1,19 @@
+{
+    "name": "@creatorshq/db",
+    "private": true,
+    "main": "./src/index.ts",
+    "types": "./src/index.ts",
+    "scripts": {
+        "prisma:generate": "prisma generate --schema prisma/schema.prisma",
+        "prisma:migrate": "prisma migrate dev --schema prisma/schema.prisma",
+        "prisma:studio": "prisma studio --schema prisma/schema.prisma",
+        "prisma:format": "prisma format --schema prisma/schema.prisma"
+    },
+    "dependencies": {
+        "@prisma/client": "^5.18.0"
+    },
+    "devDependencies": {
+        "prisma": "^5.18.0",
+        "typescript": "^5.5.4"
+    }
+}
